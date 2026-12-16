@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jouez à pierre, feuille, ciseaux contre l'ordinateur.">
+    <title>Pierre, feuille, ciseaux</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="home-link" href="../index.html">← Mes projets</a>
+        <p class="header-note">Mini-projet JavaScript</p>
+    </header>
+
+    <main class="page-content">
+        <section class="game-card" aria-labelledby="page-title">
+            <div class="intro">
+                <p class="eyebrow">À toi de jouer</p>
+                <h1 id="page-title">Pierre, feuille, ciseaux</h1>
+                <p class="intro-text">Choisis un signe. L'ordinateur fera son choix en même temps que toi.</p>
+            </div>
+
+            <section class="score-board" aria-label="Scores de la partie">
+                <div class="score-item">
+                    <span class="score-label">Joueur</span>
+                    <strong id="player-score" class="score-number">0</strong>
+                </div>
+                <span class="score-separator" aria-hidden="true">:</span>
+                <div class="score-item">
+                    <span class="score-label">Ordinateur</span>
+                    <strong id="computer-score" class="score-number">0</strong>
+                </div>
+            </section>
+
+            <p class="round-info">La partie se termine au premier joueur qui atteint <strong>5 points</strong>.</p>
+
+            <section class="play-area" aria-labelledby="choice-title">
+                <h2 id="choice-title">Fais ton choix</h2>
+                <div class="choices">
+                    <button class="choice-button" type="button" data-choice="pierre" aria-label="Choisir pierre">
+                        <span class="choice-emoji" aria-hidden="true">✊</span>
+                        <span>Pierre</span>
+                    </button>
+                    <button class="choice-button" type="button" data-choice="feuille" aria-label="Choisir feuille">
+                        <span class="choice-emoji" aria-hidden="true">✋</span>
+                        <span>Feuille</span>
+                    </button>
+                    <button class="choice-button" type="button" data-choice="ciseaux" aria-label="Choisir ciseaux">
+                        <span class="choice-emoji" aria-hidden="true">✌️</span>
+                        <span>Ciseaux</span>
+                    </button>
+                </div>
+            </section>
+
+            <section class="result-panel" aria-live="polite" aria-atomic="true">
+                <p id="round-message" class="round-message">La partie va commencer. Bonne chance !</p>
+                <div class="versus-line">
+                    <p>Toi : <strong id="player-choice">—</strong></p>
+                    <span aria-hidden="true">VS</span>
+                    <p>Ordinateur : <strong id="computer-choice">—</strong></p>
+                </div>
+            </section>
+
+            <div class="game-actions">
+                <button id="reset-button" class="reset-button" type="button">Recommencer la partie</button>
+            </div>
+
+            <section class="history-section" aria-labelledby="history-title">
+                <div class="history-heading">
+                    <h2 id="history-title">Historique des manches</h2>
+                    <span id="round-count" class="round-count">0 manche</span>
+                </div>
+                <ol id="history-list" class="history-list">
+                    <li class="empty-history">Les résultats apparaîtront ici.</li>
+                </ol>
+            </section>
+        </section>
+
+        <p class="page-footer">Un petit jeu classique, réalisé en HTML, CSS et JavaScript.</p>
+    </main>
+</body>
+</html>
