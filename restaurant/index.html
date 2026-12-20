@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Le Petit Patio, restaurant fictif : découvrez la carte et préparez votre réservation.">
+    <title>Le Petit Patio | Restaurant</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a class="brand" href="index.html">Le Petit <span>Patio</span></a>
+            <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
+                <span></span><span></span><span></span>
+            </button>
+            <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
+                <a href="#accueil">Accueil</a>
+                <a href="#carte">La carte</a>
+                <a href="#apropos">À propos</a>
+                <a href="#reservation">Réservation</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="accueil" class="hero">
+            <div class="container hero-content">
+                <p class="eyebrow">Cuisine généreuse · Ambiance tranquille</p>
+                <h1>Un bon repas, sans se presser.</h1>
+                <p>Bienvenue au Petit Patio, un restaurant fictif inspiré des saveurs tunisiennes et des repas que l'on aime partager.</p>
+                <a class="button-link" href="#carte">Découvrir la carte</a>
+            </div>
+        </section>
+
+        <section id="carte" class="section container" aria-labelledby="menu-title">
+            <div class="section-heading">
+                <p class="eyebrow">Fait avec simplicité</p>
+                <h2 id="menu-title">Quelques plats de la maison</h2>
+                <p>Une petite sélection pour présenter notre menu.</p>
+            </div>
+            <div class="menu-grid">
+                <article class="dish-card">
+                    <img src="images/couscous.svg" alt="Illustration d'une assiette de couscous aux légumes">
+                    <div class="dish-info"><div><h3>Couscous aux légumes</h3><p>Semoule, légumes de saison et pois chiches.</p></div><strong>18 DT</strong></div>
+                </article>
+                <article class="dish-card">
+                    <img src="images/brik.svg" alt="Illustration d'une brik à l'œuf">
+                    <div class="dish-info"><div><h3>Brik à l'œuf</h3><p>Feuille croustillante, œuf et persil.</p></div><strong>7 DT</strong></div>
+                </article>
+                <article class="dish-card">
+                    <img src="images/poulet.svg" alt="Illustration d'un plat de poulet grillé">
+                    <div class="dish-info"><div><h3>Poulet grillé</h3><p>Poulet mariné, pommes de terre et salade.</p></div><strong>22 DT</strong></div>
+                </article>
+                <article class="dish-card">
+                    <img src="images/citronnade.svg" alt="Illustration d'un verre de citronnade">
+                    <div class="dish-info"><div><h3>Citronnade maison</h3><p>Citron frais et une touche de menthe.</p></div><strong>5 DT</strong></div>
+                </article>
+            </div>
+        </section>
+
+        <section id="apropos" class="about-section" aria-labelledby="about-title">
+            <div class="container about-content">
+                <div>
+                    <p class="eyebrow">Notre idée</p>
+                    <h2 id="about-title">Un endroit simple où se retrouver.</h2>
+                </div>
+                <p>Le Petit Patio est un exemple de site vitrine réalisé pour le cours de programmation web. Le menu, les horaires et le formulaire servent à présenter les différentes parties d'un site de restaurant.</p>
+            </div>
+        </section>
+
+        <section id="reservation" class="section container" aria-labelledby="reservation-title">
+            <div class="section-heading">
+                <p class="eyebrow">On vous garde une place</p>
+                <h2 id="reservation-title">Demande de réservation</h2>
+                <p>Remplissez les informations ci-dessous pour tester le formulaire.</p>
+            </div>
+            <form id="reservation-form" class="reservation-form" novalidate>
+                <div class="form-field">
+                    <label for="guest-name">Nom complet</label>
+                    <input id="guest-name" name="name" type="text" autocomplete="name" required minlength="2" placeholder="Votre nom">
+                </div>
+                <div class="form-field">
+                    <label for="reservation-date">Date souhaitée</label>
+                    <input id="reservation-date" name="date" type="date" required>
+                </div>
+                <div class="form-field">
+                    <label for="guest-count">Nombre de personnes</label>
+                    <select id="guest-count" name="people" required>
+                        <option value="">Choisir</option>
+                        <option value="1">1 personne</option>
+                        <option value="2">2 personnes</option>
+                        <option value="3">3 personnes</option>
+                        <option value="4">4 personnes</option>
+                        <option value="5">5 personnes</option>
+                        <option value="6">6 personnes</option>
+                        <option value="7">7 personnes</option>
+                        <option value="8">8 personnes</option>
+                    </select>
+                </div>
+                <button class="button-link" type="submit">Vérifier la demande</button>
+                <p id="reservation-feedback" class="feedback" role="status" aria-live="polite"></p>
+                <p class="form-note">Démo pédagogique : aucune réservation réelle n'est envoyée.</p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div><strong>Le Petit Patio</strong><p>Restaurant fictif · La Manouba, Tunisie</p></div>
+            <div><strong>Horaires</strong><p>Tous les jours · 11h30 – 22h00</p></div>
+            <div><strong>Contact</strong><p>contact@lepetitpatio.example</p></div>
+            <a href="../index.html">Retour à mes projets ↑</a>
+        </div>
+    </footer>
+</body>
+</html>

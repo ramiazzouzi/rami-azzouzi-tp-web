@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" role="img" aria-labelledby="title desc">
+  <title id="title">Illustration de profil</title>
+  <desc id="desc">Silhouette neutre sur un fond bleu clair.</desc>
+  <rect width="360" height="360" rx="28" fill="#dce8f1"/>
+  <circle cx="180" cy="132" r="66" fill="#6f879e"/>
+  <path d="M65 330c9-77 52-119 115-119s106 42 115 119" fill="#315d83"/>
+  <path d="M126 132c0-33 24-58 54-58s54 25 54 58" fill="#536b82" opacity=".35"/>
+  <circle cx="180" cy="180" r="150" fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="3"/>
+</svg>

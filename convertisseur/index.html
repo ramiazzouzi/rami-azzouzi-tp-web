@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Convertisseur de longueurs, de masses et de températures en JavaScript.">
+    <title>Convertisseur d'unités</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="topbar">
+        <div class="container topbar-inner">
+            <a class="back-link" href="../index.html">← Mes projets</a>
+            <span>Outil de conversion</span>
+        </div>
+    </header>
+
+    <main class="container page-content">
+        <section class="converter-card" aria-labelledby="page-title">
+            <div class="intro">
+                <p class="eyebrow">Un calcul rapide</p>
+                <h1 id="page-title">Convertisseur d'unités</h1>
+                <p>Choisis une catégorie, saisis une valeur et sélectionne les unités à convertir.</p>
+            </div>
+
+            <div class="category-field">
+                <label for="category">Type de conversion</label>
+                <select id="category">
+                    <option value="length">Longueur</option>
+                    <option value="mass">Masse</option>
+                    <option value="temperature">Température</option>
+                </select>
+            </div>
+
+            <div class="conversion-row">
+                <div class="unit-field">
+                    <label for="value">Valeur</label>
+                    <input id="value" type="number" step="any" inputmode="decimal" placeholder="Ex. 12,5">
+                </div>
+                <div class="unit-field">
+                    <label for="from-unit">De</label>
+                    <select id="from-unit"></select>
+                </div>
+            </div>
+
+            <div class="swap-row">
+                <span>Convertir vers</span>
+                <button id="swap-button" type="button" aria-label="Inverser les unités">⇅ Inverser</button>
+            </div>
+
+            <div class="unit-field to-field">
+                <label for="to-unit">Vers</label>
+                <select id="to-unit"></select>
+            </div>
+
+            <section class="result-box" aria-live="polite" aria-atomic="true">
+                <p>Résultat</p>
+                <strong id="result">—</strong>
+                <span id="result-detail">Le résultat apparaîtra ici.</span>
+            </section>
+            <p id="error-message" class="error-message" role="alert"></p>
+        </section>
+        <p class="page-note">Les conversions sont calculées directement dans le navigateur avec JavaScript.</p>
+    </main>
+</body>
+</html>

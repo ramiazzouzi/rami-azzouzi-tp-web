@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Une petite application de liste de tâches avec sauvegarde locale.">
+    <title>Ma liste de tâches | To-Do List</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="topbar">
+        <div class="container topbar-inner">
+            <a class="back-link" href="../index.html">← Mes projets</a>
+            <span class="topbar-label">Organisation personnelle</span>
+        </div>
+    </header>
+
+    <main class="container app-layout">
+        <section class="app-card" aria-labelledby="page-title">
+            <div class="app-heading">
+                <p class="eyebrow">Une chose après l'autre</p>
+                <h1 id="page-title">Ma liste de tâches</h1>
+                <p>Ajoute ce que tu dois faire et coche les tâches au fur et à mesure.</p>
+            </div>
+
+            <form id="task-form" class="task-form">
+                <label class="visually-hidden" for="task-input">Nouvelle tâche</label>
+                <input id="task-input" name="task" type="text" maxlength="120" placeholder="Ex. Réviser JavaScript" autocomplete="off" required>
+                <button type="submit">Ajouter</button>
+            </form>
+            <p id="task-feedback" class="feedback" role="status" aria-live="polite"></p>
+
+            <div class="list-toolbar">
+                <p id="remaining-count" class="remaining-count">0 tâche restante</p>
+                <div class="filters" role="group" aria-label="Filtrer les tâches">
+                    <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">Toutes</button>
+                    <button class="filter-button" type="button" data-filter="active" aria-pressed="false">Actives</button>
+                    <button class="filter-button" type="button" data-filter="done" aria-pressed="false">Terminées</button>
+                </div>
+            </div>
+
+            <ul id="task-list" class="task-list" aria-label="Liste des tâches"></ul>
+            <div id="empty-state" class="empty-state">
+                <span aria-hidden="true">✓</span>
+                <p>Ta liste est vide pour le moment.</p>
+            </div>
+            <div class="bottom-actions">
+                <p id="total-count">0 tâche au total</p>
+                <button id="clear-completed" class="clear-button" type="button">Supprimer les terminées</button>
+            </div>
+        </section>
+        <p class="storage-note">Les tâches sont enregistrées dans le navigateur avec localStorage. Elles restent disponibles après un rechargement sur le même navigateur.</p>
+    </main>
+</body>
+</html>
